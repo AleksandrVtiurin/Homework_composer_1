@@ -1,1 +1,16 @@
 # Homework_composer_1
+{
+    "name": "vsani/composer",
+    "description": "Homework composer_1",
+    "type": "library",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Aleksandr"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require-dev": {
+        "psr/log": "^3.0"
+    }
+}
